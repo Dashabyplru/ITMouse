@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>История изменений текста</title>
+    <style>
+        #controls {
+            margin-bottom: 10px;
+        }
+        button {
+            margin: 0 5px;
+        }
+    </style>
+</head>
+<body>
+    <div id="controls">
+        <button id="prevBtn">←</button>
+        <button id="nextBtn">→</button>
+    </div>
+    <h1>Введите текст</h1>
+    <textarea id="myTextarea"></textarea>
+
+    <script>
+        const textarea = document.getElementById('myTextarea');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+
+        // Получаем историю из localStorage или создаем новую
+        let history = localStorage.getItem('textareaHistory') ? localStorage.getItem('textareaHistory').split('|') : [];
+        let currentIndex = history.length ? history.length - 1 : -1;
+
+        // Функция для обновления истории
+        function updateHistory() {
+            const currentText = textarea.value;
+            if (currentIndex === -1 || history[currentIndex] !== currentText) {
+                // Добавляем новый текст в историю
+                history.push(currentText);
+                currentIndex++;
+                localStorage.setItem('textareaHistory', history.join('|'));
+            }
+        }
+
+        // Функция для загрузки текста из истории
+        function loadText(index) {
+            if (index >= 0 && index < history.length) {
+                textarea.value = history[index];
+                currentIndex = index;
+            }
+            updateButtons();
+        }
+
+        // Обновление состояния кнопок
+        function updateButtons() {
+            prevBtn.disabled = currentIndex <= 0;
+            nextBtn.disabled = currentIndex >= history.length - 1;
+        }
+
+        // Обработчик ввода текста
+        textarea.addEventListener('input', updateHistory);
+
+        // Обработчик нажатия на кнопку "предыдущий"
+        prevBtn.addEventListener('click', () => {
+            loadText(currentIndex - 1);
+        });
+
+        // Обработчик нажатия на кнопку "следующий"
+        nextBtn.addEventListener('click', () => {
+            loadText(currentIndex + 1);
+        });
+
+        // Загружаем последний текст из истории при загрузке страницы
+        window.onload = () => {
+            if (history.length > 0) {
+                loadText(currentIndex);
+            }
+            updateButtons();
+        };
+    </script>
+</body>
+</html>

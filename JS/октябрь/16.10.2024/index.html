@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SVG</title>
+    <style>
+        svg {
+            width: 1000px;
+            height: 800px;
+        }
+    </style>
+</head>
+<body>
+    <div><button id="toggleButton">Сменить на ночь</button></div>
+    <svg  width="800" height="600" id="svg"></svg>
+    <script type="text/javascript">
+        var svg = document.getElementById("svg");
+
+        var sky = document.createElementNS('http://www.w3.org/2000/svg',"rect");
+        sky.setAttribute("id","sky");
+        sky.setAttribute("width","800");
+        sky.setAttribute("height","600");
+        sky.setAttribute("fill","skyblue");
+
+        var sun = document.createElementNS('http://www.w3.org/2000/svg',"circle");
+        sun.setAttribute("id","sun");
+        sun.setAttribute("cx","700");
+        sun.setAttribute("cy","100");
+        sun.setAttribute("r","50");
+        sun.setAttribute("fill","yellow");
+        var grass = document.createElementNS('http://www.w3.org/2000/svg',"rect");
+        grass.setAttribute("y","600");
+        grass.setAttribute("width","800");
+        grass.setAttribute("height","200");
+        grass.setAttribute("fill","green");
+
+        var house = document.createElementNS('http://www.w3.org/2000/svg',"rect");
+        house.setAttribute("x","70");
+        house.setAttribute("y","100");
+        house.setAttribute("width","200");
+        house.setAttribute("height","500");
+        house.setAttribute("fill","gray");
+        
+        svg.appendChild(sky);
+        svg.appendChild(grass);
+        svg.appendChild(house);
+        svg.appendChild(sun);
+        
+        let oy = 168;
+        for (let i = 0;i<4;i++) {
+            let ox = 90;
+            for(let k = 0;k<3;k++){
+                var windows = document.createElementNS('http://www.w3.org/2000/svg',"rect");
+                windows.setAttribute("class","windows");
+                windows.setAttribute("x",`${ox}`);
+                windows.setAttribute("y",`${oy}`);
+                windows.setAttribute("width","40");
+                windows.setAttribute("height","40");
+                windows.setAttribute("fill","white");
+                ox = ox + 60;
+                svg.appendChild(windows); 
+            }
+            oy = oy + 108;         
+        }
+        var home = document.createElementNS('http://www.w3.org/2000/svg',"rect");
+        home.setAttribute("x","340");
+        home.setAttribute("y","450");
+        home.setAttribute("width","200");
+        home.setAttribute("height","150");
+        home.setAttribute("fill","lightcoral");
+        svg.appendChild(home);
+
+        var krisha = document.createElementNS('http://www.w3.org/2000/svg',"polygon");
+        krisha.setAttribute("points","340,450 440,340 540,450");
+        krisha.setAttribute("fill","saddlebrown");
+        svg.appendChild(krisha);
+
+        document.body.appendChild(svg);
+
+        
+        
+        var win = document.createElementNS('http://www.w3.org/2000/svg',"rect");
+        win.setAttribute("id","win");
+        win.setAttribute("x","370");
+        win.setAttribute("y","500");
+        win.setAttribute("width","40");
+        win.setAttribute("height","40");
+        win.setAttribute("fill","white");
+        svg.appendChild(win);
+
+        var win1 = document.createElementNS('http://www.w3.org/2000/svg',"rect");
+        win1.setAttribute("id","win1");
+        win1.setAttribute("x","470");
+        win1.setAttribute("y","500");
+        win1.setAttribute("width","40");
+        win1.setAttribute("height","40");
+        win1.setAttribute("fill","white");
+        svg.appendChild(win1);
+
+        var door = document.createElementNS('http://www.w3.org/2000/svg',"rect");
+        door.setAttribute("x","420");
+        door.setAttribute("y","530");
+        door.setAttribute("width","40");
+        door.setAttribute("height","70");
+        door.setAttribute("fill","burlywood");
+        svg.appendChild(door);
+            
+        const button = document.getElementById('toggleButton');
+
+        button.addEventListener('click', () => {
+            if (document.getElementById("win1").getAttribute("fill") === "white") {
+                for (var i = 0; i < document.getElementsByClassName("windows").length; i++) {
+                    document.getElementsByClassName("windows")[i].setAttribute("fill","yellow");
+                }
+                button.textContent = 'Сменить на день';
+                document.getElementById("win1").setAttribute("fill","yellow");
+                document.getElementById("win").setAttribute("fill","yellow");
+                document.getElementById("sky").setAttribute("fill","#171d98");
+                document.getElementById("sun").setAttribute("fill","white");
+            }   
+            else {
+                for (var i = 0; i < document.getElementsByClassName("windows").length; i++) {
+                    document.getElementsByClassName("windows")[i].setAttribute("fill","white");
+                }
+                button.textContent = 'Сменить на ночь';
+                document.getElementById("win1").setAttribute("fill","white");
+                document.getElementById("win").setAttribute("fill","white");
+                document.getElementById("sky").setAttribute("fill","skyblue");
+                document.getElementById("sun").setAttribute("fill","yellow");
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>htmls</title>
+</head>
+<body>
+    <div><button id="toggleButton">Сменить на ночь</button></div>
+	<canvas id='CVA' width='800' height='600'></canvas>
+<script>
+        var cvs=document.getElementById('CVA');
+        var ctx=cvs.getContext('2d');
+        let color = "white";
+		let sky1 = "skyblue";
+        let sun1 = 'yellow';
+        let grass1 = 'green';
+
+		function sky(){
+			ctx.fillStyle = sky1;
+			ctx.fillRect(0,0,800,600);
+		}
+
+		function grass(){
+			ctx.fillStyle = grass1;
+			ctx.fillRect(0,500,cvs.width,600);
+		}
+
+        function sun() {
+            ctx.fillStyle = sun1; 
+            ctx.beginPath();
+            ctx.arc(700, 100, 50, 0, Math.PI * 2);
+            ctx.fill();
+        }
+
+        
+
+        function mnogo() {
+            ctx.fillStyle = 'gray';
+            ctx.fillRect(70,50,270,450);
+            let oy = 98;
+            for (let i = 0;i<4;i++) {
+            let ox = 90;
+            	for(let k = 0;k<3;k++){
+            		ctx.fillStyle = color;
+            		ctx.fillRect(ox,oy,40,40);
+            		ox = ox + 90;
+            	}
+            oy = oy + 108;	
+        	}
+        }
+
+        
+        function house() {
+            //Рисуем стены дома
+            ctx.fillStyle = '#8B4513'; // Коричневый цвет
+            ctx.fillRect(400, 400, 100, 100); // x, y, ширина, высота
+
+            // Рисуем крышу
+            ctx.beginPath();
+            ctx.moveTo(390, 400); // Левый нижний угол крыши
+            ctx.lineTo(450, 350); // Вершина крыши
+            ctx.lineTo(510, 400); // Правый нижний угол крыши
+            ctx.closePath();
+            ctx.fillStyle = '#A52A2A'; // Цвет крыши
+            ctx.fill();
+
+            // Рисуем окна
+            ctx.fillStyle = color; // Цвет окон
+            ctx.fillRect(410, 420, 30, 30); // Левое окно
+            ctx.fillRect(460, 420, 30, 30); // Правое окно
+
+            // Рисуем дверцу
+            ctx.fillStyle = '#654321'; // Цвет двери
+            ctx.fillRect(430, 450, 40, 50); // Дверь
+        
+
+            
+        }
+       
+
+        sky();
+        sun();
+        house();
+        mnogo();
+        grass();
+
+        const button = document.getElementById('toggleButton');
+
+        button.addEventListener('click', () => {
+            if (color === "white"){
+                button.textContent = 'Сменить на день';
+                sky1 = "#171d98";
+                sky();
+                sun1 = "white";
+                sun();
+                color = "yellow";
+                mnogo();
+                house();
+                grass();
+            }
+            else{
+                button.textContent = 'Сменить на ночь';
+                sky1 = "skyblue";
+                sky();
+                sun1 = "yellow";
+                sun();
+                color = "white";
+                mnogo();
+                house();
+                grass();
+            }
+        });
+
+</script>
+
+
+</body>
+</html>

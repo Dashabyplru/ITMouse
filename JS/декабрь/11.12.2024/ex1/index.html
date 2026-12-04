@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Textarea</title>
+</head>
+<body>
+	<h1>Введите текст</h1>
+	<textarea id="mytextarea" ></textarea>
+	<script>
+		function loadtext() {
+			const save = localStorage.getItem("textareaContent");
+			if(save){
+				document.getElementById('mytextarea').value = save;
+			}
+		}
+		function saved(){
+			const textarea = document.getElementById('mytextarea').value;
+			localStorage.setItem("textareaContent",textarea);
+		}
+		window.onload = loadtext;
+
+		document.getElementById('mytextarea').addEventListener('input',saved);
+	</script>
+</body>
+</html>

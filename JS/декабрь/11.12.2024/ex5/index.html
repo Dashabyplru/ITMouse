@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Organaizer</title>
+</head>
+<body>
+	<h1>Organaizer</h1>
+	<input type="date" id="dueDate" required>
+	<input type="text" id="task" placeholder="task" required>
+	<button onclick="addTask()">Add Task</button>
+	<button onclick="sortTasks()">Sort Tasks</button>
+	<h2>Tasks</h2>
+	<ul id="taskList">
+	</ul>
+	<script>
+		// Функция для загрузки и отображения задач
+        function loadTasks() {
+            const tasks = JSON.parse(localStorage.getItem('tasks')) || [];
+            displayTasks(tasks);
+        }
+
+        // Функция для отображения задач
+        function displayTasks(tasks) {
+            const taskList = document.getElementById('taskList');
+            taskList.innerHTML = '';
+            tasks.forEach((task, index) => {
+                const li = document.createElement('li');
+                li.textContent = `${task.task} - Сдать до: ${new Date(task.dueDate).toLocaleDateString()}           `;
+                const deleteButton = document.createElement('button');
+                deleteButton.textContent = 'Удалить';
+                deleteButton.onclick = () => deleteTask(index);
+                li.appendChild(deleteButton);
+                taskList.appendChild(li);
+            });
+        }
+
+        // Функция для добавления новой задачи
+        function addTask() {
+            const taskInput = document.getElementById('task').value.trim();
+            const dueDateInput = document.getElementById('dueDate').value;
+            if (taskInput && dueDateInput) {
+                const tasks = JSON.parse(localStorage.getItem('tasks')) || [];
+                tasks.push({ task: taskInput, dueDate: dueDateInput });
+                localStorage.setItem('tasks', JSON.stringify(tasks));
+                document.getElementById('task').value = '';
+                document.getElementById('dueDate').value = '';
+                loadTasks();
+            } else {
+                alert("Пожалуйста, заполните все поля.");
+            }
+        }
+
+        // Функция для удаления задачи
+        function deleteTask(index) {
+            const tasks = JSON.parse(localStorage.getItem('tasks')) || [];
+            tasks.splice(index, 1);
+            localStorage.setItem('tasks', JSON.stringify(tasks));
+            loadTasks();
+        }
+
+        // Функция для сортировки задач по дате
+        function sortTasks() {
+            let tasks = JSON.parse(localStorage.getItem('tasks')) || [];
+            tasks.sort((a, b) => new Date(a.dueDate) - new Date(b.dueDate));
+            localStorage.setItem('tasks', JSON.stringify(tasks));
+            loadTasks();
+        }
+
+        // Загружаем задачи при загрузке страницы
+        window.onload = loadTasks;
+	</script>
+</body>
+</html>

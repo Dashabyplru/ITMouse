@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форма с сохранением данных</title>
+</head>
+<body>
+    <form id="myForm">
+        <input type="text" name="username" placeholder="Имя пользователя" />
+        <textarea name="bio" placeholder="О себе"></textarea>
+        <input type="checkbox" name="subscribe" /> Подписаться на новости
+        <div>
+            <label><input type="radio" name="gender" value="male" /> Мужчина</label>
+            <label><input type="radio" name="gender" value="female" /> Женщина</label>
+        </div>
+        <select name="country">
+            <option value="">Выберите страну</option>
+            <option value="ru">Россия</option>
+            <option value="us">США</option>
+            <option value="de">Германия</option>
+        </select>
+        <button type="submit">Отправить</button>
+    </form>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+    const form = document.getElementById('myForm');
+
+    // Функция для загрузки данных из localStorage
+    function loadFormData() {
+        for (let element of form.elements) {
+            if (element.name) {
+                const savedValue = localStorage.getItem(element.name);
+                if (savedValue) {
+                    switch (element.type) {
+                        case 'text':
+                        case 'textarea':
+                        case 'select-one':
+                            element.value = savedValue;
+                            break;
+                        case 'checkbox':
+                            element.checked = savedValue === 'true';
+                            break;
+                        case 'radio':
+                            if (element.value === savedValue) {
+                                element.checked = true;
+                            }
+                            break;
+                    }
+                }
+            }
+        }
+    }
+
+    // Функция для сохранения данных в localStorage
+    function saveFormData() {
+        for (let element of form.elements) {
+            if (element.name) {
+                switch (element.type) {
+                    case 'text':
+                    case 'textarea':
+                    case 'select-one':
+                        localStorage.setItem(element.name, element.value);
+                        break;
+                    case 'checkbox':
+                        localStorage.setItem(element.name, element.checked);
+                        break;
+                    case 'radio':
+                        if (element.checked) {
+                            localStorage.setItem(element.name, element.value);
+                        }
+                        break;
+                }
+            }
+        }
+    }
+
+    // Загружаем данные при загрузке страницы
+    loadFormData();
+
+    // Сохраняем данные при отправке формы
+    form.addEventListener('submit', (event) => {
+        saveFormData();
+        // Здесь можно добавить логику отправки формы, если нужно
+        event.preventDefault(); // Отменяем отправку для демонстрации
+    });
+
+    // Также можно сохранить данные при изменении значений
+    form.addEventListener('change', saveFormData);
+});
+
+    </script>
+</body>
+</html>

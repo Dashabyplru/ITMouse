@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Календарь дел</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Органайзер</h1>
+        <div class="calendar">
+            <div class="header">
+                <button id="prevWeek">&lt;</button>
+                <h2 id="monthYear"></h2>
+                <button id="nextWeek">&gt;</button>
+            </div>
+            <div class="days-of-week">
+                <div>Monday</div>
+                <div>Tuesday</div>
+                <div>Wednesday</div>
+                <div>Thursday</div>
+                <div>Friday</div>
+                <div>Saturday</div>
+                <div>Sunday</div>
+            </div>
+            <div class="days" id="days"></div>
+        </div>
+
+        <div id="modal" class="modal">
+            <input type="text" id="taskInput" placeholder="Введите дело">
+            <button id="addTaskButton">Добавить дело</button>
+            <button id="closeModalButton">Закрыть</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

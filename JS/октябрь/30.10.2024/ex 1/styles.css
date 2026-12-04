@@ -1,0 +1,21 @@
+body {
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.field {
+    width: 80vw; /* Ширина поля */
+    height: 60vh; /* Высота поля */
+    background-color: #e0e0e0;
+    border: 2px solid #333;
+}
+
+.ball {
+    width: 50px; /* Ширина мяча */
+    height: 50px; /* Высота мяча */
+    background-color: #ff5722;
+    border-radius: 50%;
+    position: absolute;
+    transition: transform 0.2s ease; /* Анимация перемещения */
+}
