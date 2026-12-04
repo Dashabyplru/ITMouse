@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="450.0" prefWidth="650.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo.PEOPLES">
+    <children>
+        <Label fx:id="lbName" layoutX="72.0" layoutY="82.0" prefHeight="42.0" prefWidth="106.0" text="Имя" />
+        <Label fx:id="lbAge" layoutX="72.0" layoutY="171.0" prefHeight="42.0" prefWidth="106.0" text="Возраст" />
+        <Label fx:id="lbHeight" layoutX="72.0" layoutY="282.0" prefHeight="42.0" prefWidth="106.0" text="Рост" />
+        <TextField fx:id="name" layoutX="234.0" layoutY="91.0" />
+        <TextField fx:id="age" layoutX="235.0" layoutY="192.0" />
+        <TextField fx:id="height" layoutX="235.0" layoutY="282.0" />
+        <Button fx:id="btnSave" layoutX="444.0" layoutY="354.0" mnemonicParsing="false" onAction="#Save" prefHeight="42.0" prefWidth="142.0" text="Сохранить человека" />
+        <Button fx:id="btnPath" layoutX="72.0" layoutY="354.0" mnemonicParsing="false" onAction="#openPath" prefHeight="42.0" prefWidth="170.0" text="Выбрать место для записи" />
+    </children>
+</AnchorPane>

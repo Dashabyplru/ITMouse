@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="330.0" prefWidth="450.0" style="-fx-background-color: red;" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.findaccord.HelloController">
+   <children>
+      <Button fx:id="btn1" layoutX="84.0" layoutY="80.0" mnemonicParsing="false" onAction="#click" prefHeight="59.0" prefWidth="74.0" text="Button" />
+      <Button fx:id="btn2" layoutX="159.0" layoutY="80.0" mnemonicParsing="false" onAction="#click" prefHeight="59.0" prefWidth="74.0" text="Button" />
+      <Button fx:id="btn3" layoutX="233.0" layoutY="80.0" mnemonicParsing="false" onAction="#click" prefHeight="59.0" prefWidth="74.0" text="Button" />
+      <Button fx:id="btn4" layoutX="308.0" layoutY="80.0" mnemonicParsing="false" onAction="#click" prefHeight="59.0" prefWidth="74.0" text="Button" />
+      <Button fx:id="btn5" layoutX="84.0" layoutY="139.0" mnemonicParsing="false" onAction="#click" prefHeight="59.0" prefWidth="74.0" text="Button" />
+      <Button fx:id="btn6" layoutX="159.0" layoutY="139.0" mnemonicParsing="false" onAction="#click" prefHeight="59.0" prefWidth="74.0" text="Button" />
+      <Button fx:id="btn7" layoutX="234.0" layoutY="139.0" mnemonicParsing="false" onAction="#click" prefHeight="59.0" prefWidth="74.0" text="Button" />
+      <Button fx:id="btn8" layoutX="308.0" layoutY="139.0" mnemonicParsing="false" onAction="#click" prefHeight="59.0" prefWidth="74.0" text="Button" />
+      <Button fx:id="btn9" layoutX="84.0" layoutY="198.0" mnemonicParsing="false" onAction="#click" prefHeight="59.0" prefWidth="74.0" text="Button" />
+      <Button fx:id="btn10" layoutX="159.0" layoutY="198.0" mnemonicParsing="false" onAction="#click" prefHeight="59.0" prefWidth="74.0" text="Button" />
+      <Button fx:id="btn11" layoutX="234.0" layoutY="198.0" mnemonicParsing="false" onAction="#click" prefHeight="59.0" prefWidth="74.0" text="Button" />
+      <Button fx:id="btn12" layoutX="308.0" layoutY="198.0" mnemonicParsing="false" onAction="#click" prefHeight="59.0" prefWidth="74.0" text="Button" />
+   </children>
+</AnchorPane>

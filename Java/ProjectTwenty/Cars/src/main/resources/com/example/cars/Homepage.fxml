@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="685.0" style="-fx-background-color: #72afe8;" stylesheets="@../cars/Design.css" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.cars.Homepage_Controller">
+   <children>
+      <AnchorPane fx:id="holderPane" layoutX="234.0" layoutY="49.0" prefHeight="450.0" prefWidth="450.0" style="-fx-background-color: white;" />
+      <Label layoutX="274.0" layoutY="14.0" text="Добро пожаловать!">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="40.0" layoutY="168.0" text="Обзор автомобиля">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="20.0" layoutY="196.0" prefHeight="68.0" prefWidth="198.0" text="Добро пожаловать, здесь вы найдете информацию об автомобилях" wrapText="true">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="12.0" layoutY="282.0" text="Информационная панель">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Button layoutX="13.0" layoutY="330.0" mnemonicParsing="false" prefHeight="27.0" prefWidth="144.0" text="Домашняя страница" />
+      <Button layoutX="14.0" layoutY="374.0" mnemonicParsing="false" prefHeight="27.0" prefWidth="91.0" text="Мо машины" />
+      <Button layoutX="13.0" layoutY="417.0" mnemonicParsing="false" prefHeight="27.0" prefWidth="54.0" text="о нас" />
+      <Button layoutX="40.0" layoutY="458.0" mnemonicParsing="false" prefHeight="27.0" prefWidth="158.0" text="Связь с нами" />
+      <MenuButton layoutX="622.0" layoutY="12.0" mnemonicParsing="false" prefHeight="35.0" prefWidth="46.0" AnchorPane.bottomAnchor="460.0" AnchorPane.rightAnchor="10.0" AnchorPane.topAnchor="10.0">
+        <items>
+          <MenuItem mnemonicParsing="false" onAction="#closeWindow" text="Close" />
+          <MenuItem mnemonicParsing="false" text="Action 2" />
+        </items>
+         <graphic>
+            <ImageView fitHeight="28.0" fitWidth="8.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@Pict/Картинки для проекта/choice_1.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </MenuButton>
+      <Circle fx:id="Avatar" fill="DODGERBLUE" layoutX="118.0" layoutY="90.0" onMouseClicked="#openWindows" radius="76.0" stroke="BLACK" strokeType="INSIDE" />
+   </children>
+</AnchorPane>

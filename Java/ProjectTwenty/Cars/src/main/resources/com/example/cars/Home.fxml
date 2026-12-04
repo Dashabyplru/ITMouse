@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="homes" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="450.0" minWidth="450.0" prefHeight="450.0" prefWidth="450.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.cars.HomeController">
+   <children>
+      <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="14.0" layoutY="25.0" onMouseClicked="#createPage" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@Pict/Картинки для проекта/cars/chevrolet.jpg" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="225.0" layoutY="25.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@Pict/Картинки для проекта/cars/suzuki.jpg" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="14.0" layoutY="253.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@Pict/Картинки для проекта/cars/hunday.jpeg" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="225.0" layoutY="248.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@Pict/Картинки для проекта/cars/motors.PNG" />
+         </image>
+      </ImageView>
+      <Label layoutX="86.0" layoutY="184.0" prefHeight="19.0" prefWidth="85.0" text="Chevrolet">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="311.0" layoutY="186.0" text="Suzuki">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="86.0" layoutY="377.0" text="Hyundai">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="309.0" layoutY="377.0" text="Motors">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

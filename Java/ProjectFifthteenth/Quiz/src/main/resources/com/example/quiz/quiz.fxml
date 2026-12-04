@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="pane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="800.0" stylesheets="@../quiz/Design.css" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.quiz.QuizController">
+   <children>
+      <GridPane prefHeight="168.0" prefWidth="705.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <Circle fx:id="c1" fill="DODGERBLUE" radius="31.0" stroke="BLACK" strokeType="INSIDE" styleClass="circle" />
+            <Circle fx:id="c2" fill="#1f93ff" radius="31.0" stroke="BLACK" strokeType="INSIDE" styleClass="circle" GridPane.columnIndex="1" />
+            <Circle fx:id="c3" fill="DODGERBLUE" radius="31.0" stroke="BLACK" strokeType="INSIDE" styleClass="circle" GridPane.columnIndex="2" />
+            <Circle fx:id="c4" fill="DODGERBLUE" radius="31.0" stroke="BLACK" strokeType="INSIDE" styleClass="circle" GridPane.columnIndex="3" GridPane.halignment="CENTER" />
+            <Circle fx:id="c5" fill="DODGERBLUE" radius="31.0" stroke="BLACK" strokeType="INSIDE" styleClass="circle" GridPane.columnIndex="4" />
+            <Circle fx:id="c6" fill="DODGERBLUE" radius="31.0" stroke="BLACK" strokeType="INSIDE" styleClass="circle" GridPane.columnIndex="5" />
+            <Circle fx:id="c7" fill="DODGERBLUE" radius="31.0" stroke="BLACK" strokeType="INSIDE" styleClass="circle" GridPane.columnIndex="6" />
+            <Circle fx:id="c8" fill="DODGERBLUE" radius="31.0" stroke="BLACK" strokeType="INSIDE" styleClass="circle" GridPane.columnIndex="7" />
+            <Circle id="circle" fx:id="c9" fill="DODGERBLUE" radius="31.0" stroke="BLACK" strokeType="INSIDE" styleClass="circle" GridPane.columnIndex="8" />
+            <Circle id="circle" fx:id="c10" fill="DODGERBLUE" radius="31.0" stroke="BLACK" strokeType="INSIDE" styleClass="circle" GridPane.columnIndex="9" />
+            <Circle id="circle" fx:id="c11" fill="DODGERBLUE" radius="31.0" stroke="BLACK" strokeType="INSIDE" styleClass="circle" GridPane.columnIndex="10" />
+            <Circle id="circle" fx:id="c12" fill="DODGERBLUE" radius="31.0" stroke="BLACK" strokeType="INSIDE" styleClass="circle" GridPane.columnIndex="11" />
+            <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="23.0" prefWidth="40.0" text="1" GridPane.halignment="CENTER" />
+            <Label text="2" GridPane.columnIndex="1" GridPane.halignment="CENTER" />
+            <Label text="3" GridPane.columnIndex="2" GridPane.halignment="CENTER" GridPane.valignment="CENTER" />
+            <Label text="4" GridPane.columnIndex="3" GridPane.halignment="CENTER" />
+            <Label text="5" GridPane.columnIndex="4" GridPane.halignment="CENTER" />
+            <Label text="6" GridPane.columnIndex="5" GridPane.halignment="CENTER" />
+            <Label text="7" GridPane.columnIndex="6" GridPane.halignment="CENTER" />
+            <Label text="9" GridPane.columnIndex="8" GridPane.halignment="CENTER" />
+            <Label text="8" GridPane.columnIndex="7" GridPane.halignment="CENTER" />
+            <Label text="10" GridPane.columnIndex="9" GridPane.halignment="CENTER" />
+            <Label text="11" GridPane.columnIndex="10" GridPane.halignment="CENTER" />
+            <Label text="12" GridPane.columnIndex="11" GridPane.halignment="CENTER" />
+         </children>
+      </GridPane>
+      <Label id="lbQuestion" fx:id="lbQuestion" layoutX="14.0" layoutY="163.0" prefHeight="74.0" prefWidth="756.0" text="Label" wrapText="true" AnchorPane.leftAnchor="14.0" AnchorPane.rightAnchor="26.0">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <RadioButton fx:id="rb1" layoutX="21.0" layoutY="263.0" mnemonicParsing="false" text="RadioButton">
+         <font>
+            <Font name="Wingdings 2" size="17.0" />
+         </font>
+         <toggleGroup>
+            <ToggleGroup fx:id="rbAnswer" />
+         </toggleGroup>
+      </RadioButton>
+      <RadioButton fx:id="rb2" layoutX="21.0" layoutY="308.0" mnemonicParsing="false" text="RadioButton" toggleGroup="$rbAnswer">
+         <font>
+            <Font name="Wingdings 2" size="17.0" />
+         </font>
+      </RadioButton>
+      <RadioButton fx:id="rb3" layoutX="21.0" layoutY="354.0" mnemonicParsing="false" text="RadioButton" toggleGroup="$rbAnswer">
+         <font>
+            <Font name="Wingdings 2" size="17.0" />
+         </font>
+      </RadioButton>
+      <Button id="btnQuestion" fx:id="btnQuestion" layoutX="512.0" layoutY="329.0" mnemonicParsing="false" onAction="#NextQuestion" prefHeight="50.0" prefWidth="224.0" text="Next">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

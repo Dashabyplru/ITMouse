@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" prefHeight="443.0" prefWidth="608.0" spacing="20.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+
+    <Label fx:id="welcomeText" />
+   <StackPane prefHeight="394.0" prefWidth="650.0">
+      <children>
+         <Label alignment="CENTER" prefHeight="66.0" prefWidth="306.0" text="Нажми,если любишь котиков" textAlignment="CENTER" />
+         <Button alignment="CENTER" mnemonicParsing="false" text="Кря кря кря" />
+      </children>
+   </StackPane>
+</VBox>

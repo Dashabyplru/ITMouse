@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="450.0" prefWidth="450.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.cars.CarsInfoController">
+   <children>
+      <ListView fx:id="lvCarsInfo" layoutX="10.0" layoutY="10.0" prefHeight="430.0" prefWidth="430.0" />
+   </children>
+</AnchorPane>

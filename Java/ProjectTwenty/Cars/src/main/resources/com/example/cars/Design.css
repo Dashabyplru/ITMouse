@@ -1,0 +1,34 @@
+#ap{
+    -fx-background-color : #2f333d;
+}
+.button{
+    -fx-background-color : #2594f7;
+}
+#btnRegister{
+    -fx-background-color : #161928;
+}
+#btnClose{
+    -fx-background-color : #161928;
+}
+#ap1{
+    -fx-background-color : #2f333d;
+}
+.menu-button > .arrow-button > .arrow{
+    -fx-padding: 0;
+
+}
+.menu-button > .arrow-button {
+    -fx-padding: 0;
+
+}
+.context-menu{
+    -fx-background-color: #2594f7;
+    -fx-cursor: hand;
+}
+.menu-button{
+    -fx-background-color: #2594f7;
+    -fx-cursor: hand;
+}
+.menu-button.menu-item.label{
+    -fx-cursor: hand;
+}

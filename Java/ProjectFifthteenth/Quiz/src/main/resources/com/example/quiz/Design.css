@@ -1,0 +1,16 @@
+#lbQuestion{
+-fx-background-color: #b497ff;
+-fx-text-fill: black;
+}
+
+.circle{
+-fx-fill: #447aff;
+}
+
+#btnQuestion{
+-fx-background-color: #b497ff;
+}
+
+#pane{
+-fx-background-color: #acc3ff;
+}

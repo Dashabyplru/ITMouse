@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="1200.0" style="-fx-background-color: #cecdf3;" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.quiz.HelloController">
+   <children>
+      <Label layoutX="488.0" layoutY="41.0" text="Добро пожаловать!">
+         <font>
+            <Font name="Arial Black" size="30.0" />
+         </font>
+      </Label>
+      <AnchorPane layoutX="7.0" layoutY="169.0" prefHeight="200.0" prefWidth="223.0" style="-fx-background-color: #cecdf3;">
+         <children>
+            <Button layoutX="72.0" layoutY="172.0" mnemonicParsing="false" onAction="#USA" prefHeight="40.0" prefWidth="80.0" text="Click" />
+            <ImageView fitHeight="152.0" fitWidth="223.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../start/dostoprimechatelnosti-new-york-33.jpg" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+      <AnchorPane layoutX="258.0" layoutY="169.0" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #cecdf3;">
+         <children>
+            <Button layoutX="72.0" layoutY="172.0" mnemonicParsing="false" onAction="#UK" prefHeight="40.0" prefWidth="80.0" text="Click" />
+            <ImageView fitHeight="152.0" fitWidth="223.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../start/whocouldimag.jpg" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+      <AnchorPane layoutX="512.0" layoutY="169.0" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #cecdf3;">
+         <children>
+            <Button layoutX="66.0" layoutY="172.0" mnemonicParsing="false" onAction="#Indonesia" prefHeight="40.0" prefWidth="80.0" text="Click" />
+            <ImageView fitHeight="141.0" fitWidth="211.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../start/2807290899.jpg" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+      <AnchorPane layoutX="744.0" layoutY="169.0" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #cecdf3;">
+         <children>
+            <Button layoutX="66.0" layoutY="172.0" mnemonicParsing="false" onAction="#UAE" prefHeight="40.0" prefWidth="80.0" text="Click" />
+            <ImageView fitHeight="141.0" fitWidth="223.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../start/16764001798_e1e0f0c46c_b.jpg" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+      <AnchorPane layoutX="976.0" layoutY="169.0" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #cecdf3;">
+         <children>
+            <Button layoutX="66.0" layoutY="172.0" mnemonicParsing="false" onAction="#Georgia" prefHeight="40.0" prefWidth="80.0" text="Click" />
+            <ImageView fitHeight="141.0" fitWidth="211.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../start/1662366597_j-33.jpg" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+      <Label layoutX="89.0" layoutY="123.0" text="USA">
+         <font>
+            <Font name="Arial Black" size="25.0" />
+         </font>
+      </Label>
+      <Label layoutX="348.0" layoutY="123.0" text="UK">
+         <font>
+            <Font name="Arial Black" size="25.0" />
+         </font>
+      </Label>
+      <Label layoutX="551.0" layoutY="123.0" text="Indonesia">
+         <font>
+            <Font name="Arial Black" size="25.0" />
+         </font>
+      </Label>
+      <Label layoutX="821.0" layoutY="123.0" text="UAE">
+         <font>
+            <Font name="Arial Black" size="25.0" />
+         </font>
+      </Label>
+      <Label layoutX="1028.0" layoutY="123.0" text="Georgia">
+         <font>
+            <Font name="Arial Black" size="25.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

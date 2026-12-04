@@ -1,0 +1,2 @@
+public class GenericsClass1 {
+}

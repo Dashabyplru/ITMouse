@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="450.0" prefWidth="670.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.filmscontroller.FilmsController">
+   <children>
+      <Button layoutX="500.0" layoutY="368.0" mnemonicParsing="false" onAction="#Save" prefHeight="49.0" prefWidth="122.0" text="Сохранить" />
+      <Button layoutX="64.0" layoutY="368.0" mnemonicParsing="false" onAction="#OpenPath" prefHeight="50.0" prefWidth="122.0" text="Выберите файл" />
+      <TextField fx:id="txName" layoutX="395.0" layoutY="46.0" prefHeight="50.0" prefWidth="226.0" />
+      <Label layoutX="64.0" layoutY="46.0" prefHeight="50.0" prefWidth="226.0" text="Введите название фильма" />
+      <CheckBox fx:id="cbDrama" layoutX="64.0" layoutY="105.0" mnemonicParsing="false" prefHeight="35.0" prefWidth="130.0" text="Драма" />
+      <CheckBox fx:id="cbHitman" layoutX="64.0" layoutY="149.0" mnemonicParsing="false" prefHeight="35.0" prefWidth="154.0" text="Боевик" />
+      <CheckBox fx:id="cbComedy" layoutX="64.0" layoutY="199.0" mnemonicParsing="false" prefHeight="35.0" prefWidth="106.0" text="Комедия" />
+      <CheckBox fx:id="cbFantasy" layoutX="64.0" layoutY="241.0" mnemonicParsing="false" prefHeight="35.0" prefWidth="154.0" text="Фэнтэзи" />
+      <CheckBox fx:id="cbThriller" layoutX="64.0" layoutY="288.0" mnemonicParsing="false" prefHeight="35.0" prefWidth="106.0" text="Ужасы" />
+   </children>
+</AnchorPane>

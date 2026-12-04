@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" prefHeight="363.0" prefWidth="440.0" spacing="20.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.secondprogramm.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+   <BorderPane prefHeight="366.0" prefWidth="519.0">
+      <top>
+         <Button fx:id="btn2" onAction="#onTranslateClickControl2" text="Top" BorderPane.alignment="CENTER" />
+      </top>
+      <right>
+         <Button fx:id="btn3" onAction="#onTranslateClickControl3" text="Right" BorderPane.alignment="CENTER" />
+      </right>
+      <bottom>
+         <Button fx:id="btn4" onAction="#onTranslateClickControl4" text="Bottom" BorderPane.alignment="CENTER" />
+      </bottom>
+      <left>
+         <Button fx:id="btn5" onAction="#onTranslateClickControl5" text="Left" BorderPane.alignment="CENTER" />
+      </left>
+   </BorderPane>
+   <TilePane prefHeight="226.0" prefWidth="275.0">
+      <children>
+      
+          <Label fx:id="welcomeText" />
+         <BorderPane prefHeight="200.0" prefWidth="200.0" />
+      </children>
+   </TilePane>
+</VBox>
