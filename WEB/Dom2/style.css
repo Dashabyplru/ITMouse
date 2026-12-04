@@ -1,0 +1,10 @@
+
+div{
+    font-size: 30px;
+}
+.sleep{
+    display: none;
+}
+.work{
+    display: block;
+}

@@ -1,0 +1,143 @@
+.bg{
+	height: auto;
+	width: auto;
+	background-image: url(../image/bg.png);
+	background-repeat: no-repeat;
+	background-size: 100%;
+	margin: 0;
+	padding: 0;
+}
+.header{
+	color:white;
+	font-size:25px;
+	display:flex;
+	justify-content: space-around;
+}
+.Text{
+	color:white;
+	font-size:45px;
+	margin-left: 340px;
+	width:33%;
+	display: flex;
+	flex-direction: column;
+}
+button{
+	background-color:yellow;
+	border-radius: 10px;
+	height: 88px;
+	
+	/*animation-iteration-count: infinite;*/
+}
+button:hover{
+	animation-name: anim;
+	animation-duration: 3s;
+	animation-delay: 0s;
+	transform: scale(1.05);
+}
+@keyframes anim{
+	100%{
+		background-color: #f0941d;
+
+	}
+}
+
+.perexod{
+	height: 88px;
+	width: 35%;
+	font-size:25px;
+}
+.catalog{
+	background-image: url(../image/Catalog.png);
+	width:100%;
+	height: 1796px;
+	margin: 0;
+	padding: 0;
+	background-size: 100%;
+	background-repeat: no-repeat;
+}
+.peoples{
+	width:100%;
+	font-size: 48px;
+}
+.cart{
+	width:30%;
+	padding-left: 30px;
+	display: inline-block;
+	padding-top:20px;
+}
+.text{
+	width:247px;
+	font-size: 25px;
+	margin-left: 44px;
+	margin-top: 50px;
+}
+.images{
+	width:380px;
+	height: 245px;
+	margin-left: auto;
+    margin-right: auto;
+}
+.images:hover{
+	transform:scale(1.1);
+	margin-left: auto;
+  	margin-right: auto;
+}
+.cost{
+	font-size:25px;
+	margin-left: 44px;
+}
+.zakazat{
+	width:30%;
+	margin-left: 44px;
+	font-size:20px;
+}
+.carts{
+	display: flex;
+	flex-wrap: wrap;
+}
+.carts div:hover{
+	border:solid black 3px;
+}
+.phone{
+	background-image: url(../image/Content.png);
+	background-repeat: no-repeat;
+	background-size: 100%;
+	height: 1052px;
+}
+.Header{
+	width:25%;
+	font-size: 30px;
+	margin-left: 950px;
+	padding-top: 379px;
+	color:white;
+}
+.dowload{
+	font-size: 30px;
+	margin-left: 950px;
+}
+.girl{
+	background-image: url(../image/Girl.png);
+	background-repeat: no-repeat;
+	background-size: 100%;
+	width:100%;
+	height: 780px;
+	font-size:2vw;
+}
+.name{
+	position: relative;
+	left:45vw;
+	top:550px;
+	font-size: 30px;
+}
+.gotov{
+	width:380px;
+	margin-left: 72px;
+	margin-top: 1px;
+	font-size:28px;
+}
+ul{
+	font-size:23px;
+}
+.question{
+	font-size: 27px;
+}

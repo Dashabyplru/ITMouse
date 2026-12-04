@@ -1,0 +1,14 @@
+
+.hell{
+    background-color: rgb(53, 130, 182);
+    border: 2px black solid;
+    position: absolute;
+    left: 200px;
+    top: 50px;
+}
+.sleep{
+    display: none;
+}
+.work{
+    display: block;
+}

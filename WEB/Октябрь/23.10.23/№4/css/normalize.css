@@ -1,0 +1,22 @@
+.p {
+  width:60%;
+  margin:10px auto;
+}
+li:hover{text-decoration:underline;}
+
+.img{border:solid 8px;
+  width:60%;
+}
+img:hover{
+  border: solid red 8px;
+}
+.p1:hover{
+  text-decoration:underline;
+}
+li{
+list-style-type:none;}
+li:before{
+content:"###";
+color:red;
+margin-right: 1em;
+font-size: 2em;}

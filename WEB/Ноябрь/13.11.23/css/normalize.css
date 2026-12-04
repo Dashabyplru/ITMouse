@@ -1,0 +1,59 @@
+img{
+	width:100%;
+}
+.content{
+	width:100%;
+	height: 1786px;
+}
+.header{
+	width: 100%;
+ margin-top:46px;
+}
+.bg{
+width:100%;
+height: 1294px;
+background-image: url(../image/bg.png);}
+
+.pir{
+font-size:40px; 
+margin-top:307px; 
+margin-left:370px; 
+color:white;
+width:629px;
+height:334px;
+}
+.perexod{
+width:277px;
+height:88px;
+border:solid yellow 3px;
+background-color: yellow;
+margin-left:370px;
+border-radius: 5px;
+font-size:40px;
+}
+.iphone{
+	width:100%;
+	height:1352px;
+	background-image: url(../image/Контент.png);
+}
+.zakaz{
+	width:481px;
+	height: 454px;
+	margin-left: 1070px;
+	font-size:40px;
+	color:yellow;
+}
+.foto{
+	width:320px;
+	height: 88px;
+	margin-top:466px;
+	margin-left: 1070px;
+	border:solid yellow 3px;
+	background-color: yellow;
+	border-radius: 5px;
+	font-size:40px;
+}
+@media screen and (max-width:1000px){
+	
+
+}

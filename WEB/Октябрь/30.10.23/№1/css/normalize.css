@@ -1,0 +1,13 @@
+.track li:nth-child(odd){
+  display: none;
+}
+.album li:nth-child(odd){
+  visibility: hidden;
+}
+
+.div{
+  width:30%;
+  heigth:50px;
+  border:solid red 2px;
+  display: inline-block;  
+}

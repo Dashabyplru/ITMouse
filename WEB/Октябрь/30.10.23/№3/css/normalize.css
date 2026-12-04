@@ -1,0 +1,39 @@
+div div:nth-child(1) {
+  border: solid 3px orange;
+  background-color: orange;
+  width: 15%;
+  height: 300px;
+  display: inline-block;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+div div:nth-child(2) {
+  border: solid 3px green;
+  background-color: green;
+  width: 30%;
+  height: 300px;
+  display: inline-block;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+div div:nth-child(3) {
+  border: solid 3px yellow;
+  background-color: yellow;
+  width: 15%;
+  height: 300px;
+  display: inline-block;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+div div:nth-child(4) {
+  height: 150px;
+  width: 60%;
+  border: solid blue 3px;
+  display: inline-block;
+  box-sizing: border-box;
+  font-size: 16px;
+  background-color: blue;
+}
+.main{
+  font-size:0px;
+}

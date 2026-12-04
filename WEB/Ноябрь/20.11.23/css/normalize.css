@@ -1,0 +1,72 @@
+.bg{
+margin:0;
+height: 1294px;
+background-image: url(../image/Начало.png);
+background-size: 100%;
+}
+
+.pir{
+font-size:40px; 
+margin-top:307px; 
+margin-left:370px; 
+color:white;
+width:629px;
+height:334px;
+}
+
+.perexod{
+width:277px;
+height:88px;
+border:solid yellow 3px;
+background-color: yellow;
+margin-left:370px;
+border-radius: 5px;
+font-size:40px;
+}
+.content{
+	height: 1786px;
+	background-image: url(../image/Каталог.png);
+background-size: 100%;}
+
+.iphone{
+	height:1352px;
+	background-image: url(../image/Контент.png);
+	background-size: 100%;
+}
+.zakaz{
+	width:481px;
+	height: 454px;
+	margin-left: 1070px;
+	font-size:40px;
+	color:yellow;
+}
+.foto{
+	width:320px;
+	height: 88px;
+	margin-top:466px;
+	margin-left: 1070px;
+	border:solid yellow 3px;
+	background-color: yellow;
+	border-radius: 5px;
+	font-size:40px;
+}	
+.girl{
+	height: 830px;
+	background-image: url(../image/Девочка.png);
+	background-size: 100%;
+}
+.otzyv{
+	height: 1505px;
+	background-image: url(../image/Отзывы.png);
+    background-size: 100%;
+}
+.galery{
+	height: 1545px;
+	background-image: url(../image/Галерея.png);
+	background-size: 100%;
+}
+.gorforma{
+	height: 912px;
+	background-image: url(../image/Горизонтальная.png);
+	background-size: 100%;
+}
