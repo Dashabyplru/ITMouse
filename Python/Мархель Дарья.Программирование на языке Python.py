@@ -1,0 +1,489 @@
+import turtle
+
+sc=turtle.Screen()
+bg=turtle.textinput("Bg Color","Какого цвета вы хотите чтобы был фон?")
+bg_1=turtle.textinput("Color eyes","Какого цвета вы хотите чтобы были глаза?")
+sc.bgcolor(bg)
+w=744
+h=839
+sc.setup(width=w,height=h,startx=80,starty=80)
+
+x_start= -w/2
+y_start= h/2
+
+t=turtle.Turtle()
+t.speed("fastest")
+t.penup()
+t.goto(x_start,y_start)
+t.pendown()
+
+
+def threeCorners(x1,y1,x2,y2,x3,y3,color):
+    t.color(color)
+    t.penup()
+    t.goto(x_start+x1,y_start-y1)
+    t.begin_fill()
+    t.pendown()
+    t.goto(x_start+x2,y_start-y2)
+    t.goto(x_start+x3,y_start-y3)
+    t.end_fill()
+
+def fourCorners(x1,y1,x2,y2,x3,y3,x4,y4,color):
+    t.color(color)
+    t.begin_fill()
+    t.penup()
+    t.goto(x_start+x1,y_start-y1)
+    t.pendown()
+    t.goto(x_start+x2,y_start-y2)
+    t.goto(x_start+x3,y_start-y3)
+    t.goto(x_start+x4,y_start-y4)
+    t.end_fill()
+
+def fiveCorners(x1,y1,x2,y2,x3,y3,x4,y4,x5,y5,color):
+    t.color(color)
+    t.begin_fill()
+    t.penup()
+    t.goto(x_start+x1,y_start-y1)
+    t.pendown()
+    t.goto(x_start+x2,y_start-y2)
+    t.goto(x_start+x3,y_start-y3)
+    t.goto(x_start+x4,y_start-y4)
+    t.goto(x_start+x5,y_start-y5)
+    t.end_fill()
+
+def sixCorners(x1,y1,x2,y2,x3,y3,x4,y4,x5,y5,x6,y6,color):
+    t.color(color)
+    t.begin_fill()
+    t.penup()
+    t.goto(x_start+x1,y_start-y1)
+    t.pendown()
+    t.goto(x_start+x2,y_start-y2)
+    t.goto(x_start+x3,y_start-y3)
+    t.goto(x_start+x4,y_start-y4)
+    t.goto(x_start+x5,y_start-y5)
+    t.goto(x_start+x6,y_start-y6)
+    t.end_fill()
+
+def fifteenCorners(x1,y1,x2,y2,x3,y3,x4,y4,x5,y5,x6,y6,x7,y7,x8,y8,x9,y9,x10,y10,x11,y11,x12,y12,color):
+    t.color(color)
+    t.begin_fill()
+    t.penup()
+    t.goto(x_start+x1,y_start-y1)
+    t.pendown()
+    t.goto(x_start+x2,y_start-y2)
+    t.goto(x_start+x3,y_start-y3)
+    t.goto(x_start+x4,y_start-y4)
+    t.goto(x_start+x5,y_start-y5)
+    t.goto(x_start+x6,y_start-y6)
+    t.goto(x_start+x7,y_start-y7)
+    t.goto(x_start+x8,y_start-y8)
+    t.goto(x_start+x9,y_start-y9)
+    t.goto(x_start+x10,y_start-y10)
+    t.goto(x_start+x11,y_start-y11)
+    t.goto(x_start+x12,y_start-y12)
+    t.end_fill()
+
+def eyes(x1,y1,number,bg_1):
+    t.color(bg_1)
+    t.begin_fill()
+    t.penup()
+    t.goto(x_start+x1,y_start-y1)
+    t.pendown()
+    t.circle(number)
+    t.end_fill()
+
+#1
+threeCorners(257,797,306,785,317,825,"#cf98b8")
+#2
+threeCorners(257,797,306,785,197,743,"#ddbbd3")
+#3
+threeCorners(197,743,306,785,254,735,"#eaefeb")
+#4
+threeCorners(254,735,306,785,292,723,"#ffffe3")
+#5
+threeCorners(292,723,306,785,377,748,"#fafbca")
+#6
+threeCorners(377,748,306,785,449,778,"#fffff4")
+#7
+threeCorners(460,726,449,778,377,748,"#fafbca")
+#8
+threeCorners(449,778,460,726,502,736,"#ffffe3")
+#9
+threeCorners(449,778,502,736,557,747,"#eaefeb")
+#10
+threeCorners(557,747,449,778,506,794,"#ddbbd3")
+#11
+threeCorners(506,794,449,778,439,824,"#cf98b8")
+#12
+threeCorners(306,785,449,778,380,828,"#cd9eb9")
+#13
+threeCorners(180,679,292,723,254,735,"#e0eff4")
+#14
+threeCorners(254,735,180,679,197,743,"#e7b896")
+#15
+threeCorners(197,743,152,730,180,679,"#d88970")
+#16
+threeCorners(180,679,163,708,122,703,"#a4848b")
+#17
+threeCorners(122,703,180,679,63,669,"#d68d6c")
+#18
+threeCorners(63,669,152,598,61,642,"#927370")
+#19
+threeCorners(152,598,180,679,63,669,"#ecb89b")
+#20
+threeCorners(180,679,152,598,228,627,"#ffe0ab")
+#21
+threeCorners(292,723,180,679,228,627,"#e5d4b4")
+#22
+threeCorners(292,723,228,627,321,642,"#f7cf9c")
+#23
+fiveCorners(344,656,365,681,378,688,292,723,321,642,"#fefbc6")
+#24
+threeCorners(292,723,350,740,378,688,"#ded5ce")
+#25
+fourCorners(378,688,350,740,377,748,406,743,"#c8b5ae")
+#26
+threeCorners(406,743,378,688,460,726,"#ded5ce")
+#27
+fiveCorners(460,726,437,642,417,653,393,679,378,688,"#fefbc6")
+#28
+threeCorners(437,642,460,726,532,626,"#f7cf9c")
+#29
+threeCorners(460,726,532,626,578,675,"#e5d4b4")
+#30
+threeCorners(532,626,578,675,607,598,"#ffe0ab")
+#31
+threeCorners(578,675,607,598,695,666,"#ecb89b")
+#32
+threeCorners(695,666,578,675,637,701,"#d68d6c")
+#33
+threeCorners(593,712,578,675,637,701,"#a4848b")
+#34
+threeCorners(578,675,557,747,601,732,"#d88970")
+#35
+threeCorners(557,747,578,675,502,736,"#e7b896")
+#36
+threeCorners(578,675,502,736,460,726,"#e0eff4")
+#37
+threeCorners(607,598,695,666,698,638,"#927370")
+#38
+threeCorners(695,666,724,587,707,541,"#b49c92")
+#39
+threeCorners(698,638,707,541,607,598,"#b38e8c")
+#40
+threeCorners(707,541,607,598,661,525,"#b5a28c")
+#41
+threeCorners(661,525,642,472,607,598,"#d18972")
+#42
+threeCorners(642,472,607,598,585,527,"#a2827e")
+#43
+threeCorners(585,527,642,472,587,457,"#cdc3ab")
+#44
+fiveCorners(587,457,577,486,563,508,539,525,585,527,"#def099")
+#45
+threeCorners(607,598,585,527,527,560,"#94746f")
+#46
+threeCorners(585,527,527,560,539,525,"#cfc677")
+#47
+threeCorners(527,560,539,525,481,533,"#fcc163")
+#48
+threeCorners(527,560,607,598,532,626,"#b58d95")
+#49
+threeCorners(532,626,527,560,470,570,"#dc9380")
+#50
+threeCorners(470,570,527,560,481,533,"#fdd493")
+#51
+threeCorners(481,533,455,510,454,537,"#8c613d")
+#52
+threeCorners(454,537,481,533,470,570,"#b3a86f")
+#53
+threeCorners(437,642,532,626,470,570,"#e7aa7b")
+#54
+threeCorners(470,570,437,642,454,537,"#876041")
+#55
+threeCorners(437,642,454,537,423,587,"#706063")
+#56
+threeCorners(437,642,423,587,406,631,"#9b5530")
+#57
+threeCorners(423,587,406,631,378,637,"#cb694a")
+#58
+fiveCorners(417,653,393,679,393,664,402,651,409,648,"#826241")
+#59
+fiveCorners(344,656,365,681,367,665,359,655,350,651,"#826241")
+#yjc
+fifteenCorners(409,648,393,664,393,679,378,688,365,681,344,656,321,642,351,631,378,637,406,631,437,642,417,653,"#e25a15")
+#59
+fiveCorners(344,656,365,681,367,665,359,655,350,651,"#826241")
+#60
+threeCorners(378,637,351,631,338,582,"#cb694a")
+#61
+threeCorners(351,631,338,582,321,642,"#9b5530")
+#62
+threeCorners(338,582,321,642,305,544,"#706063")
+#63
+threeCorners(321,642,305,544,288,574,"#876041")
+#64
+threeCorners(305,544,288,574,278,533,"#b3a86f")
+#65
+threeCorners(278,533,305,544,300,510,"#8c613d")
+#66
+threeCorners(288,574,278,533,232,559,"#fdd493")
+#67
+threeCorners(288,574,321,642,228,627,"#e7aa7b")
+#68
+threeCorners(288,574,232,559,228,627,"#dc9380")
+#69
+threeCorners(278,533,232,559,222,527,"#fcc163")
+#70
+threeCorners(232,559,222,527,172,522,"#cfc677")
+#71
+threeCorners(232,559,172,522,152,598,"#94746f")
+#72
+threeCorners(152,598,232,559,228,627,"#b58d95")
+#73
+threeCorners(172,522,152,598,116,471,"#a2827e")
+#74
+fiveCorners(173,454,178,483,202,515,222,527,172,522,"#def099")
+#75
+threeCorners(173,454,172,522,116,471,"#cdc3ab")
+#76
+threeCorners(152,598,116,471,95,524,"#d18972")
+#77
+threeCorners(95,524,152,598,52,537,"#b5a28c")
+#78
+threeCorners(52,537,152,598,61,642,"#b38e8c")
+#79
+threeCorners(52,537,63,669,32,584,"#b49c92")
+#80
+threeCorners(95,524,52,537,85,480,"#746163")
+#81
+threeCorners(52,537,39,401,93,379,"#bcb290")
+#83
+threeCorners(95,524,85,480,116,471,"#86442d")
+#84
+threeCorners(85,480,105,449,173,454,"#443030")
+#82
+threeCorners(52,537,93,379,152,377,"#b4aa6b")
+#85
+threeCorners(105,449,173,454,152,377,"#728232")
+#86
+threeCorners(173,454,152,377,238,377,"#cfbf8c")
+#87
+sixCorners(238,377,266,442,245,434,227,435,204,438,173,454,"#cec7be")
+#88
+threeCorners(266,442,238,377,324,440,"#f9f8c8")
+#89
+fiveCorners(324,440,300,510,293,479,281,458,266,442,"#f6f9e6")
+#veko
+fifteenCorners(266,442,245,434,227,435,204,438,173,454,178,483,202,515,222,527,278,533,300,510,293,479,281,458,"#442b32")
+#eyes_1
+eyes(235,525,40,bg_1)
+#zrachok
+fiveCorners(237,517,248,493,248,472,239,449,227,488,"#4a2c2f")
+#90
+threeCorners(300,510,324,440,349,521,"#f8f8af")
+#91
+threeCorners(305,544,349,521,300,510,"#b69046")
+#92
+threeCorners(349,521,324,440,378,493,"#bcb488")
+#93
+threeCorners(305,544,378,493,338,582,"#dd9a63")
+#94
+fourCorners(338,582,378,493,423,587,378,637,"#d6896b")
+#95
+threeCorners(378,493,423,587,454,537,"#dd9a63")
+#96
+threeCorners(454,537,412,516,455,510,"#b69046")
+#97
+threeCorners(378,493,428,442,412,516,"#bcb488")
+#98
+threeCorners(412,516,455,510,428,442,"#f8f8af")
+#99
+fourCorners(378,493,324,440,378,373,428,442,"#a5827c")
+#100
+fiveCorners(428,442,455,510,466,474,481,452,490,442,"#f6f9e6")
+#101
+threeCorners(428,442,490,442,516,376,"#f9f8c8")
+#102
+sixCorners(516,376,490,442,513,439,545,436,565,444,587,457,"#cec7be")
+#103
+threeCorners(516,376,607,380,587,457,"#cfbf8c")
+#veko_1
+fifteenCorners(587,457,577,486,563,508,539,525,481,533,455,510,466,474,481,452,490,442,513,439,545,436,565,444,"#442b32")
+#eyes
+eyes(520,525,40,bg_1)
+#zrachok_1
+fiveCorners(517,517,530,489,527,469,518,446,506,483,"#4a2c2f")
+#104
+threeCorners(587,457,607,380,654,451,"#728232")
+#105
+threeCorners(587,457,654,451,672,482,"#443030")
+#106
+threeCorners(666,377,707,541,722,402,"#bcb290")
+#107
+threeCorners(672,482,661,525,642,472,"#86442d")
+#108
+threeCorners(672,482,707,541,661,525,"#746163")
+#109
+threeCorners(607,380,707,541,666,377,"#b4aa6b")
+#110
+threeCorners(607,380,666,377,674,323,"#b68961")
+#111
+threeCorners(666,377,674,323,702,346,"#75a976")
+#112
+threeCorners(702,346,666,377,722,402,"#50846d")
+#113
+threeCorners(722,402,702,346,710,289,"#ffeaa1")
+#115
+threeCorners(674,323,586,258,694,276,"#d7896d")
+#114
+threeCorners(674,323,702,346,726,190,"#f6ffef")
+#116
+threeCorners(674,323,607,380,586,258,"#948238")
+#117
+threeCorners(607,380,586,258,466,296,"#b48665")
+#118
+threeCorners(586,258,466,296,476,223,"#8c9252")
+#119
+threeCorners(466,296,476,223,438,240,"#412d23")
+#120
+threeCorners(438,240,466,296,378,373,"#938233")
+#121
+threeCorners(378,373,466,296,450,380,"#835c56")
+#126
+threeCorners(378,373,428,442,450,380,"#cec371")
+#122
+threeCorners(466,296,476,411,428,442,"#ffe66e")
+#123
+threeCorners(466,296,476,411,516,376,"#7b493a")
+#124
+threeCorners(466,296,516,376,535,336,"#beb48b")
+#125
+threeCorners(516,376,535,336,607,380,"#6b6c32")
+#127
+threeCorners(324,440,378,373,310,383,"#cec371")
+#128
+threeCorners(378,373,310,383,286,298,"#835c56")
+#129
+threeCorners(378,373,286,298,318,240,"#938233")
+#130
+threeCorners(318,240,438,240,378,373,"#733400")
+#131
+threeCorners(286,298,318,240,280,223,"#412d23")
+#133
+threeCorners(170,255,286,298,152,377,"#b48665")
+#134
+threeCorners(286,298,324,440,280,408,"#ffe66e")
+#135
+threeCorners(280,408,238,377,286,298,"#7b493a")
+#136
+threeCorners(286,298,238,377,220,336,"#beb48b")
+#137
+threeCorners(238,377,220,336,152,377,"#6b6c32")
+#138
+threeCorners(170,255,152,377,83,317,"#948238")
+#139
+threeCorners(83,317,170,255,64,275,"#d7896d")
+#141
+threeCorners(54,346,39,401,45,287,"#ffeaa1")
+#142
+threeCorners(54,346,39,401,93,379,"#50846d")
+#143
+threeCorners(54,346,93,379,83,317,"#75a976")
+#144
+threeCorners(93,379,83,317,152,377,"#b68961")
+#145
+threeCorners(170,255,64,275,79,168,"#e7aa7b")
+#146
+threeCorners(79,168,30,192,64,275,"#ce8770")
+#140
+threeCorners(54,346,30,192,83,317,"#f6ffef")
+#147
+threeCorners(30,192,79,168,30,94,"#e6ab7a")
+#148
+threeCorners(30,94,127,113,59,43,"#f1e0d8")
+#149
+threeCorners(59,43,106,50,62,12,"#b3924c")
+#150
+threeCorners(59,43,106,50,127,113,"#cbbd89")
+#151
+threeCorners(106,50,127,113,176,125,"#937d31")
+#152
+threeCorners(30,94,127,113,79,168,"#ffd3ae")
+#153
+threeCorners(127,113,176,125,179,161,"#66672d")
+#154
+threeCorners(127,113,79,168,170,255,"#cfc7c3")
+#155
+threeCorners(127,113,170,255,179,161,"#c3b9b0")
+#156
+threeCorners(170,255,176,125,225,191,"#9b7c79")
+#157
+threeCorners(170,255,225,191,253,231,"#7c4b3a")
+#159
+threeCorners(280,223,303,181,229,175,"#794a39")
+#158
+threeCorners(176,125,280,223,253,231,"#bff7b8")
+#132
+threeCorners(280,223,286,298,170,255,"#8c9252")
+#160
+threeCorners(280,223,303,181,318,240,"#997c75")
+#161
+threeCorners(303,181,318,240,376,172,"#6f7071")
+#162
+threeCorners(318,240,376,172,438,240,"#492d29")
+#163
+threeCorners(376,172,438,240,451,181,"#6f7071")
+#164
+threeCorners(438,240,451,181,476,223,"#997c75")
+#165
+threeCorners(451,181,476,223,525,175,"#794a39")
+#167
+threeCorners(501,230,586,258,530,190,"#7c4b3a")
+#169
+threeCorners(576,128,625,116,578,160,"#66672d")
+#168
+threeCorners(576,128,586,258,530,190,"#9b7c79")
+#166
+threeCorners(476,223,501,230,576,128,"#bff7b8")
+#170
+threeCorners(576,128,625,116,646,52,"#937d31")
+#171
+threeCorners(625,116,646,52,697,39,"#cbbd89")
+#172
+threeCorners(646,52,697,39,690,12,"#b3924c")
+#173
+threeCorners(625,116,697,39,726,88,"#f1e0d8")
+#174
+threeCorners(726,88,625,116,675,169,"#ffd3ae")
+#175
+threeCorners(675,169,726,88,726,190,"#e6ab7a")
+#176
+threeCorners(726,190,675,169,694,276,"#ce8770")
+#177
+threeCorners(675,169,694,276,586,258,"#e7aa7b")
+#178
+threeCorners(586,258,675,169,625,116,"#cfc7c3")
+#179
+threeCorners(625,116,586,258,578,160,"#c3b9b0")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
